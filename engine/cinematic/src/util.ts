@@ -66,6 +66,11 @@ export function track(keys: Key<number[]>[], opts: { startVel?: "zero" | "free";
 }
 export const v3 = (a: number[]) => new THREE.Vector3(a[0], a[1], a[2]);
 
-/** full-frame focal length -> vertical fov (deg) on a 2.39:1 extraction of a 36 mm wide sensor */
-export const ASPECT = 2.39;
-export const lens = (mm: number) => (2 * Math.atan(36 / ASPECT / 2 / mm) * 180) / Math.PI;
+import { FRAME } from "./frameconfig";
+
+export const ASPECT = (typeof process !== "undefined" && process.env?.CINEMATIC_ASPECT ? Number(process.env.CINEMATIC_ASPECT) : FRAME.aspect);
+/** full-frame focal length -> vertical fov (deg). Landscape (ASPECT >= 1): a 36 mm wide sensor cut to the aspect.
+ *  Portrait (ASPECT < 1): the same full-frame sensor turned on its side, so the 36 mm side is the height. */
+export const SENSOR_W_MM = ASPECT >= 1 ? 36 : 36 * ASPECT;
+export const SENSOR_H_MM = ASPECT >= 1 ? 36 / ASPECT : 36;
+export const lens = (mm: number) => (2 * Math.atan(SENSOR_H_MM / 2 / mm) * 180) / Math.PI;

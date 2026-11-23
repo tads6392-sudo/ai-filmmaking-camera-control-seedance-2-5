@@ -5,9 +5,9 @@
 import * as THREE from "three";
 import type { Cam, Size } from "./shots";
 import type { Marks } from "./marks";
-import { ASPECT } from "./util";
+import { ASPECT, SENSOR_H_MM } from "./util";
 
-export const SENSOR_H = 36 / ASPECT;   // mm: the 2.39 extraction of a 36 mm wide sensor
+export const SENSOR_H = SENSOR_H_MM;   // mm: the film's sensor height (the 2.39 cut of a 36 mm sensor, or the 36 mm side in portrait)
 
 /** where the frame's bottom edge sits on the body, as a share of standing height from the head top (centre of each band) */
 const CUT: Record<string, number> = { ECU: 0.1, CU: 0.2, MCU: 0.3, MS: 0.48, MWS: 0.66 };

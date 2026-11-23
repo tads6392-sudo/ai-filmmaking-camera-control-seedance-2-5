@@ -26,7 +26,7 @@ const OUT = process.env.CAMERA_CONTROL_OUT ?? process.env.ROOTSONG_OUT ?? `${KF}
 fs.mkdirSync(OUT, { recursive: true });
 const clean = args.includes("--clean");   // picture only: no slate, report, subtitles or titles
 const inputProps = { standin: STANDIN, loosen: Number(opt("--loosen") ?? 1), piece: ID, slate: !clean && !args.includes("--no-slate"), report: !clean && !args.includes("--no-report"), clean, blur: !args.includes("--no-blur"), subframes: Number(opt("--subframes") ?? 1), pathtrace: Number(opt("--pathtrace") ?? 0), storyboard: args.includes("--storyboard"), pencil: args.includes("--pencil"), ghost: args.includes("--ghost"), plate: args.includes("--plate"), boxes: args.includes("--boxes"), marks: args.includes("--marks"), noScenery: args.includes("--no-scenery") };
-const chromiumOptions = { gl: "angle" };
+const chromiumOptions = { gl: process.env.CINEMATIC_GL ?? "angle" };
 
 let serveUrl = null;
 const cleanup = () => { if (serveUrl) try { fs.rmSync(serveUrl, { recursive: true, force: true }); } catch {} };

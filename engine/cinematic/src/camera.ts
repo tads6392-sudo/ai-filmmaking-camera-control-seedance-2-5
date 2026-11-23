@@ -2,9 +2,9 @@
 // computed from the same camera that renders the frame (never typed in).
 import * as THREE from "three";
 import type { Cam, Shot } from "./shots";
-import { ASPECT, lens, noise2 } from "./util";
+import { ASPECT, lens, noise2, SENSOR_W_MM } from "./util";
 
-export const SENSOR_W = 36;           // mm, full frame
+export const SENSOR_W = SENSOR_W_MM;   // mm, the film's sensor width (36 mm, or 20.25 mm in portrait)
 export const COC = 0.03;              // mm, full-frame circle of confusion
 export const PIC_W = 1920;
 

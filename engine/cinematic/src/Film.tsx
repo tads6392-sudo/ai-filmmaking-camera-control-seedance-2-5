@@ -13,10 +13,11 @@ import { pathTraceFrame } from "./pathtrace";
 import { makeInk } from "./ink";
 import { addTrackMarks } from "./trackmarks";
 import { StandIns, setStandin } from "./standins";
+import { FRAME } from "./frameconfig";
 
-export const WIDTH = 1920, HEIGHT = 1080;
-const PIC_H = Math.round(WIDTH / 2.39 / 2) * 2; // 804
-const BAR = (HEIGHT - PIC_H) / 2;
+export const WIDTH = (typeof process !== "undefined" && process.env?.CINEMATIC_W ? Number(process.env.CINEMATIC_W) : FRAME.w), HEIGHT = (typeof process !== "undefined" && process.env?.CINEMATIC_H ? Number(process.env.CINEMATIC_H) : FRAME.h);
+const PIC_H = Math.min(HEIGHT, Math.round(WIDTH / FRAME.aspect / 2) * 2); // 804 in landscape; the full frame in portrait
+const BAR = Math.max(0, (HEIGHT - PIC_H) / 2);
 
 function useWorld(piece: Piece) {
   const [world, setWorld] = useState<PieceWorld | null>(() => (piece.textures || piece.preload ? null : piece.makeWorld({})));

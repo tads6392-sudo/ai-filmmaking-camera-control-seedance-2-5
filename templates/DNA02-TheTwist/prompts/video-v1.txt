@@ -1,0 +1,44 @@
+【Generation Goal】
+
+Generate a live-action vertical 9:16 cinematic shot sequence, the final scene of a family drama. A dying 76-year-old millionaire, Richard Harrington, lies propped up in his bed in an enormous luxury bedroom at dusk. His three adult children — Daniel (38, black suit), Sophia (34, cream dress), Michael (29, navy suit) — stand at the foot of the bed and suddenly begin to laugh. Sophia's laughter dies; she crosses to the bed and delivers the final revelation. Richard's face freezes in horror. Warm bedside lamp light mixed with cool natural window light, shallow depth of field, dramatic and sombre.
+
+【Dialogue, exact words】
+
+The film holds exactly these lines, spoken by exactly these people, and no other words are spoken:
+RICHARD (shocked, confused, 4.8–6.4 s): "What's so funny?"
+SOPHIA (quietly, calm, 8.6–11.4 s): "We knew twenty years ago, Dad."
+SOPHIA (quietly, continuing, 13.0–15.7 s): "But there's something you don't know. Mom left us everything in her will."
+
+【Reference Asset Roles】
+
+@video1 is a coarse-blockout reference: a grey clay set in which each person is replaced by a tall rounded pill with loud diagonal stripes, as tall as they are, standing exactly where they stand, with a round white dot on the side they face, at eye height. Use it for the camera: positions, movements, lens feel, framing, shot size and their timing, and for where each person stands, how large each is in the frame and which way they face. The pill carries no body or pose, so every pose, gesture and expression comes from this description. Every other object in it is a simple grey stand-in that only marks where things stand: take every shape, material and look from this description. Never show a pill: each pill becomes the person it stands for. Do not adopt its grey clay set or its stand-in shapes.
+
+The set in @video1 is only a layout of crude placeholders: rebuild every wall, window, curtain, chandelier, bed, bedside table, dresser and armchair as a real, fully detailed object of the same size in the same place, with real materials, textures, wear and dirt. Plain blocks become real dark walnut wood, silk bedding, heavy cream curtains, cut crystal, polished marble. No cone, sphere, plain box or untextured surface appears in the final video.
+
+The pills' colours are only labels for where each person stands: no clothing, skin, prop or surface takes those colours or stripes, and no striped pill appears at any moment, even far in the background or in a reflection.
+
+This scene continues the same room and the same people as its earlier scene: identical faces, hair, clothing, furniture arrangement and lighting direction.
+
+【Subjects and Relationships】
+
+The red-striped pill in the bed corresponds to RICHARD HARRINGTON, 76: pale skin, grey thinning hair, deep wrinkles, white silk pyjamas, propped up against pillows, extremely weak, first confused and then terrified. The yellow-striped pill at the foot of the bed, left, corresponds to DANIEL HARRINGTON, 38: short dark brown hair, tailored black business suit. The blue-striped pill beside him corresponds to MICHAEL HARRINGTON, 29: short light brown hair, navy blue fitted suit. The green-striped pill at the foot of the bed, right, corresponds to SOPHIA HARRINGTON, 34: shoulder-length chestnut brown hair, expensive cream designer dress, subtle jewellery; she steps to the bed and delivers the final revelation. The magenta-striped pill near the bedside table corresponds to MR. THOMAS REED, 62: silver hair, rectangular glasses, charcoal suit, silent, watching.
+
+The place: the same enormous millionaire's bedroom — king-sized bed with white silk bedding, floor-to-ceiling windows with heavy cream curtains behind the bed, crystal chandelier, dark wooden furniture, elegant bedside table. Warm bedside lamp mixed with subtle cool daylight; luxurious and slightly sombre.
+
+【Camera and Event Script】
+
+The camera runs exactly as in @video1, on a vertical 9:16 frame:
+0–4.5 s: a high medium-wide master of the three siblings laughing together, Richard soft in the background.
+4.5–7.5 s: a slow push in on Richard, MS to MCU, complete confusion.
+7.5–12 s: a locked wide; Sophia's laughter dies and she crosses to the bed and stops beside her father.
+12–16 s: a very slow push in to a close-up of Richard's horrified face; his eyes widen, his mouth opens slightly, his fingers tighten around the bedsheet. The film ends on this frame.
+
+Performance: Daniel laughs first, sudden and disbelieving; Michael joins; Sophia covers her mouth, laughing, almost relieved. Richard looks at them in complete confusion, frightened. Sophia's laughter fades as she crosses; she leans slightly toward him, calm and quiet. On the final line Richard freezes; only his eyes and his fingers on the sheet move. Every action is performed with natural, realistic human motion: real weight and balance, momentum carried through each movement, loose believable arms and shoulders. The people are real human beings with natural skin, hair and clothing; no mannequin, clay figure, pill or doll appears anywhere, at any moment.
+
+Sound: clear natural dialogue as written; a subtle dramatic musical transition rising under Sophia's final line, then a sudden cinematic impact on Richard's frozen face and immediate silence; the room tone of a quiet mansion bedroom. No narration, no on-screen text.
+
+Look: the final visuals are live-action and photographic: photoreal cinema shot on an ARRI Alexa 35 with anamorphic lenses adapted to a 9:16 vertical extraction, natural film grain, soft diffusion and halation on the bedside lamps, shallow depth of field, motivated light and real atmospheric haze.
+
+【Maintain Consistency】
+
+Keep every face, hairstyle, body and outfit exactly as described and identical throughout. The bedroom stays identical: same furniture arrangement, window positions, lighting direction and decoration from the first frame to the last. Richard stays propped up in the same bed. The three siblings remain the same three individuals. Camera moves, framing, shot sizes and their timing follow @video1 exactly. Keep the lighting and time of day constant from start to end.

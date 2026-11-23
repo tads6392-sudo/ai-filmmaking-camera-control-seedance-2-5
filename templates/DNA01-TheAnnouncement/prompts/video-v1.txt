@@ -1,0 +1,48 @@
+【Generation Goal】
+
+Generate a live-action vertical 9:16 cinematic shot sequence, one continuous drama scene. A dying 76-year-old millionaire, Richard Harrington, lies propped up in his bed in an enormous luxury bedroom at dusk. His three adult children — Daniel (38, black suit), Sophia (34, cream dress), Michael (29, navy suit) — stand clustered at the foot of the bed. His family lawyer, Thomas Reed (62, charcoal suit, rectangular glasses), waits beside the bedside table. Richard raises a sealed envelope with a trembling hand and accuses his children. The lawyer opens it and reads the DNA report. Warm bedside lamp light mixed with cool natural window light, shallow depth of field, dramatic and sombre.
+
+【Dialogue, exact words】
+
+The film holds exactly these lines, spoken by exactly these people, and no other words are spoken:
+RICHARD (weak but commanding, 2.2–5.2 s): "One of you isn't mine. Whoever it is gets nothing!"
+DANIEL (accusing, 8.6–10.6 s): "Look at you. You don't even resemble him!"
+MICHAEL (defensive, 11.2–12.8 s): "Neither do you!"
+RICHARD (impatient, 13.8–15.4 s): "Read it. Now!"
+LAWYER (hesitant, 17.8–19.6 s): "Sir... there's something you need to know."
+RICHARD (20.0–20.9 s): "What?"
+LAWYER (serious, 21.2–23.8 s): "None of these children is biologically yours."
+
+【Reference Asset Roles】
+
+@video1 is a coarse-blockout reference: a grey clay set in which each person is replaced by a tall rounded pill with loud diagonal stripes, as tall as they are, standing exactly where they stand, with a round white dot on the side they face, at eye height. Use it for the camera: positions, movements, lens feel, framing, shot size and their timing, and for where each person stands, how large each is in the frame and which way they face. The pill carries no body or pose, so every pose, gesture and expression comes from this description. Every other object in it is a simple grey stand-in that only marks where things stand: take every shape, material and look from this description. Never show a pill: each pill becomes the person it stands for. Do not adopt its grey clay set or its stand-in shapes.
+
+The set in @video1 is only a layout of crude placeholders: rebuild every wall, window, curtain, chandelier, bed, bedside table, dresser and armchair as a real, fully detailed object of the same size in the same place, with real materials, textures, wear and dirt. Plain blocks become real dark walnut wood, silk bedding, heavy cream curtains, cut crystal, polished marble. No cone, sphere, plain box or untextured surface appears in the final video.
+
+The pills' colours are only labels for where each person stands: no clothing, skin, prop or surface takes those colours or stripes, and no striped pill appears at any moment, even far in the background or in a reflection.
+
+【Subjects and Relationships】
+
+The red-striped pill in the bed corresponds to RICHARD HARRINGTON, 76: wealthy, pale skin, grey thinning hair, deep wrinkles, sharp features, propped up against pillows in expensive white silk pyjamas, extremely weak but proud and commanding. The yellow-striped pill standing at the foot of the bed, left, corresponds to DANIEL HARRINGTON, 38: tall, short dark brown hair, clean shaven, athletic, tailored black business suit and white shirt. The blue-striped pill beside him corresponds to MICHAEL HARRINGTON, 29: handsome, short light brown hair, navy blue fitted suit, sarcastic and impatient. The green-striped pill at the foot of the bed, right, corresponds to SOPHIA HARRINGTON, 34: elegant, shoulder-length chestnut brown hair, expensive cream designer dress, subtle jewellery, composed and observant. The magenta-striped pill near the bedside table corresponds to MR. THOMAS REED, 62: silver hair, rectangular glasses, dark charcoal suit, white shirt and dark tie, professional and reserved. The small white rectangle on the bedside table corresponds to the sealed envelope; it stays sealed until the lawyer opens it, and it is the same envelope throughout.
+
+The place: an enormous millionaire's bedroom — a king-sized bed with white silk bedding, floor-to-ceiling windows with heavy cream curtains on the wall behind the bed, a crystal chandelier, dark wooden furniture, an elegant bedside table. Warm bedside lamp mixed with subtle cool daylight; luxurious and slightly sombre; motivated light, real atmospheric haze in the window light.
+
+【Camera and Event Script】
+
+The camera runs exactly as in @video1, on a vertical 9:16 frame:
+0–8 s: a high medium-wide master over the whole family, sinking and pushing in toward Richard's face in the bed.
+8–11 s: close-up, Daniel examining Michael's face, accusing.
+11–13.5 s: the reverse close-up, Michael firing back.
+13.5–16 s: back to Richard, closer, MS to MCU, as he thrusts the envelope toward the lawyer.
+16–19.5 s: medium close-up of the lawyer receiving the envelope and breaking the seal.
+19.5–24 s: a slow push in on the lawyer as he reads silently; his eyebrows rise; he looks at Richard, then at the three children.
+
+Performance: Richard suspicious and angry, then impatient. Daniel shocked, then quick-tempered. Sophia exchanges a nervous glance with Michael. Michael swallows nervously. The lawyer reads silently, his expression changes, he hesitates before speaking. When the revelation lands, Richard's mouth falls open and his hand drops slowly onto the bedsheet; the siblings exchange glances. Every action is performed with natural, realistic human motion: real weight and balance, momentum carried through each movement, loose believable arms and shoulders. The people are real human beings with natural skin, hair and clothing; no mannequin, clay figure, pill or doll appears anywhere, at any moment.
+
+Sound: clear natural dialogue as written, in the voices described; a low suspenseful cinematic score begins quietly and builds through the accusations; the room tone of a quiet mansion bedroom; the paper sound of the envelope's seal breaking. No narration, no on-screen text.
+
+Look: the final visuals are live-action and photographic: photoreal cinema shot on an ARRI Alexa 35 with anamorphic lenses adapted to a 9:16 vertical extraction, natural film grain, soft diffusion and halation on the bedside lamps, shallow depth of field on the close-ups, motivated light and real atmospheric haze.
+
+【Maintain Consistency】
+
+Keep every face, hairstyle, body and outfit exactly as described and identical throughout. The bedroom stays identical: same furniture arrangement, window positions, lighting direction and decoration from the first frame to the last. Richard stays propped up in the same bed. The envelope stays the same sealed envelope until the lawyer opens it, and the lawyer is the one holding and reading the report. Camera moves, framing, shot sizes and their timing follow @video1 exactly. Keep the lighting and time of day constant from start to end.
