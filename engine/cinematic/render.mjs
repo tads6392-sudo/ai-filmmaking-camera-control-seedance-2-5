@@ -27,6 +27,10 @@ fs.mkdirSync(OUT, { recursive: true });
 const clean = args.includes("--clean");   // picture only: no slate, report, subtitles or titles
 const inputProps = { standin: STANDIN, loosen: Number(opt("--loosen") ?? 1), piece: ID, slate: !clean && !args.includes("--no-slate"), report: !clean && !args.includes("--no-report"), clean, blur: !args.includes("--no-blur"), subframes: Number(opt("--subframes") ?? 1), pathtrace: Number(opt("--pathtrace") ?? 0), storyboard: args.includes("--storyboard"), pencil: args.includes("--pencil"), ghost: args.includes("--ghost"), plate: args.includes("--plate"), boxes: args.includes("--boxes"), marks: args.includes("--marks"), noScenery: args.includes("--no-scenery") };
 const chromiumOptions = { gl: process.env.CINEMATIC_GL ?? "angle" };
+// selectComposition() opens the headless browser; Remotion's default timeout there is 30 s, which a loaded shared
+// host (load 100-200) overruns again and again — five consecutive setup timeouts lost 103-182 s each. The render
+// calls below already allow 120 s; the setup gets the same budget (override: CINEMATIC_SETUP_TIMEOUT, ms).
+const setupTimeout = Number(process.env.CINEMATIC_SETUP_TIMEOUT ?? 180000);
 
 let serveUrl = null;
 const cleanup = () => { if (serveUrl) try { fs.rmSync(serveUrl, { recursive: true, force: true }); } catch {} };
@@ -36,7 +40,7 @@ for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => { cleanup(); proc
 // the mannequin rig lives in ./public/kit (shipped with the repo)
 const publicDir = process.env.CINEMATIC_PUBLIC ?? path.join(dir, "public");   // holds kit/UAL1_Standard.glb and kit/UAL2_Standard.glb (CC0, Quaternius)
 serveUrl = await bundle({ entryPoint: path.join(dir, "src/index.ts"), publicDir, enableCaching: false });
-const composition = opt("--stills-plan") || opt("--videos") ? null : await selectComposition({ serveUrl, id: ID, inputProps, chromiumOptions });
+const composition = opt("--stills-plan") || opt("--videos") ? null : await selectComposition({ serveUrl, id: ID, inputProps, chromiumOptions, timeoutInMilliseconds: setupTimeout });
 const fps = composition?.fps;
 
 if (opt("--videos")) {
@@ -45,7 +49,7 @@ if (opt("--videos")) {
   fs.mkdirSync(base, { recursive: true });
   for (const id of opt("--videos").split(",")) {
     const props = { ...inputProps, piece: id };
-    const comp = await selectComposition({ serveUrl, id, inputProps: props, chromiumOptions });
+    const comp = await selectComposition({ serveUrl, id, inputProps: props, chromiumOptions, timeoutInMilliseconds: setupTimeout });
     const t0 = Date.now();
     await renderMedia({ serveUrl, composition: comp, inputProps: props, chromiumOptions, outputLocation: path.join(base, `${id}.mp4`), codec: "h264", crf: 20, pixelFormat: "yuv420p", scale: Number(opt("--scale") ?? 0.5), concurrency: Number(opt("--concurrency") ?? 3), timeoutInMilliseconds: 120000 });
     console.log(id, Math.round((Date.now() - t0) / 1000) + "s");
@@ -56,7 +60,7 @@ if (opt("--videos")) {
   const base = opt("--out") ?? `${KF}/out/stills`;
   for (const [id, times] of Object.entries(plan)) {
     const props = { ...inputProps, piece: id };
-    const comp = await selectComposition({ serveUrl, id, inputProps: props, chromiumOptions });
+    const comp = await selectComposition({ serveUrl, id, inputProps: props, chromiumOptions, timeoutInMilliseconds: setupTimeout });
     const dir = path.join(base, id); fs.mkdirSync(dir, { recursive: true });
     for (const s of times) {
       const output = path.join(dir, `t_${Number(s).toFixed(2).padStart(6, "0")}.png`);
